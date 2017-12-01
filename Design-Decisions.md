@@ -10,7 +10,7 @@
 >- Everyone should be synced real-time 
 >- All connected parties should be involved when a new block is added - everyone mines.
 - Proof of Work
->- Three ones in the start
+>- Three ´´´1´´´'s in the start
 - Who has the rights to add - everyone has to agree
 >- Single person can add a block
 >- Multiple people needs to acknowlegde the block
