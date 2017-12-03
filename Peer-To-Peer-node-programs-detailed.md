@@ -27,11 +27,11 @@
 
 #### Block Chain Functionalities
 
-- BlockChain HQ
+- [[BlockChain HQ.go]]
 >- This file contains everything to do with blockchain as a whole, and the whole controlling of the blockchain (This has BoltDB implementations aswell, for storing the blockchain)
 
-- BlocksConstructionOffice.go
+- [[BlocksConstructionOffice.go]]
 >- This file handles everything to do with individual blocks, such as creation handling and more.
 
-- MinersGuild
+- [[MinersGuild.go]]
 >- This file handles everything to do with Proof-Of-Work principle of Blocks. This includes, Mining of blocks and Inspection.
