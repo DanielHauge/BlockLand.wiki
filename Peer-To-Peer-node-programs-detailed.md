@@ -25,7 +25,7 @@
 - PeersControllCenter.go
 >- This file contains all the logic behind setting up a peer to peer network and everything regarding peer to peer.
 
-###### Block Chain Functionalities
+##### Block Chain Functionalities
 
 - BlockChain HQ
 >- This file contains everything to do with blockchain as a whole, and the whole controlling of the blockchain (This has BoltDB implementations aswell, for storing the blockchain)
