@@ -43,7 +43,7 @@ type ProofOfWork struct {
 }
 ```
 
-And a function for generating these proof of works
+And a function for generating these proof of works. This ofcause needs to be called from a block, since its a specific block the proof should be generated with.
 
 ```golang
 func GenerateProofOfWork(b *Block) *ProofOfWork
