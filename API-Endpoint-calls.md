@@ -21,7 +21,9 @@ This call will initialize a proposition for the nodes owner to join the queue.
 - Example of return:
 
 ```Proposition has been made, and you will join the queue```
+
 or
+
 ```Proposition has been denied, you are allready in the queue```
 
 ## Unjoin
@@ -34,7 +36,9 @@ This call will initialize the owner of the node to leave the queue
 - Example of return:
 
 ```Proposition has been made, and you will leave the queue```
+
 or
+
 ```Proposition has been denied, you are not in the queue```
 
 ## Status
@@ -65,7 +69,9 @@ This call is to Confirm answer, the user will have to answer yes or no.
 - Return of Example:
 
 ``` Succesfully transfered contract to you. ```
+
 or
+
 ``` You denied the contract, you will hereby be forced to leave the queue. ```
 
 ## Move out
@@ -78,5 +84,7 @@ This call will initialize the owner of the node to move out and begin a contract
 - Example of return:
 
 ``` You have moved out and released the contract for other peers ```
+
 or 
+
 ``` You do not currently have a contract, therfore the proposition has been denied ```
