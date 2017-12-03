@@ -88,3 +88,11 @@ This call will initialize the owner of the node to move out and begin a contract
 or 
 
 ``` You do not currently have a contract, therfore the proposition has been denied ```
+
+## Get Chain
+
+This call will iterate the whole chain and post this
+
+- Route: /chain
+- Method type: GET
+
