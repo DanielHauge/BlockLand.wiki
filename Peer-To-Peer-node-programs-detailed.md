@@ -3,7 +3,7 @@
 - Main.go
 >- This file handles the main method, which is the one getting called when the program starts. Here everything gets instanced and serialized. Examples would be starting up database, connections server and everything basicly.
 
-##### Api functionalities
+#### Api functionalities
 
 - Router.go
 >- This file, is storing the functionalities to do with the multiplex router that the API uses to route calls to different logic and doing it concurrently. (This file can be changed if change is wanted in the router.
@@ -17,7 +17,7 @@
 - Handlers.go
 >- This file contains all the method for the API, what logic should be executed on which route. The routes points to these functions.
 
-##### Peer to Peer network functionalities
+#### Peer to Peer network functionalities
 
 - Messages.go
 >- This file, has structs functions to do with messages between nodes. The data, how it gets sent.
@@ -25,7 +25,7 @@
 - PeersControllCenter.go
 >- This file contains all the logic behind setting up a peer to peer network and everything regarding peer to peer.
 
-##### Block Chain Functionalities
+#### Block Chain Functionalities
 
 - BlockChain HQ
 >- This file contains everything to do with blockchain as a whole, and the whole controlling of the blockchain (This has BoltDB implementations aswell, for storing the blockchain)
