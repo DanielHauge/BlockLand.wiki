@@ -28,7 +28,7 @@ This function will be called from a specific blockchain (The global variable). I
 ```golang
 func NewBlockChain() *Blockchain
 ```
-This function will generate a new blockchain, it will be mainly called when the program starts up. (Initializing blockchain)
+This function will generate a new blockchain, it will be mainly called when the program starts up. (Initializing blockchain from database or inserting new chain into database)
 
 ```golang
 func (chain *Blockchain) GetReader() *BlockChainReader
