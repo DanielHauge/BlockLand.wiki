@@ -25,6 +25,14 @@
 - PeersControllCenter.go
 >- This file contains all the logic behind setting up a peer to peer network and everything regarding peer to peer.
 
+#### Democracy Council
+- Council.go
+>- This file contains the main council data and methods for handling a council
+- CouncilParticipantsCheck.go
+>- This handles functions for constructing a Council and agreeing on participants
+- CouncilPropositionProtocol.go
+>- This handles how the participants of the council agree upon a new block and such.
+
 #### Block Chain Functionalities
 
 - [[BlockChain HQ.go]]
