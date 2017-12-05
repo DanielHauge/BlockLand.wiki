@@ -13,3 +13,4 @@ User will be interacting with the system and acting upon it with these functiona
 ### Constraints
 - Atleast 4 nodes in the network
 - Peer-to-peer network
+- Blockchain technology implementation
