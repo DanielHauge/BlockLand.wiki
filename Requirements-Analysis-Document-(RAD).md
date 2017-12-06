@@ -215,6 +215,7 @@ Pre-conditions: There are no existing systems running.
 Post-conditions:
 - A: The system is running and listening on it's own IPv4.
 
+![https://github.com/DanielHauge/BlockLand/blob/master/Documentation/Uc1.png](https://github.com/DanielHauge/BlockLand/blob/master/Documentation/Uc1.png)
 ----------------------------
 ###### UC2
 Use case name: System startup.
@@ -235,6 +236,7 @@ Post-conditions:
 Exit condition:
 - A: System fails to connects and closes down.
 
+![https://github.com/DanielHauge/BlockLand/blob/master/Documentation/Uc2.png](https://github.com/DanielHauge/BlockLand/blob/master/Documentation/Uc2.png)
 --------------------------------
 ###### UC3
 Use case name: System update.
@@ -253,6 +255,7 @@ Post-conditions:
 - A: The system gets it's list of IPs updated
 - B: The system gets signals and begins listening on it's own IPv4
 
+![https://github.com/DanielHauge/BlockLand/blob/master/Documentation/Uc3.png](https://github.com/DanielHauge/BlockLand/blob/master/Documentation/Uc3.png)
 ----------------------------
 ###### UC4
 Use case name: First system startup.
@@ -269,6 +272,7 @@ Pre-conditions: The Hive contains atleast 1 other System.
 Post-conditions:
 - A: System Y gets it's list of IPs updated by comparing System Xs and all others in the Hive by UC3.
 
+![https://github.com/DanielHauge/BlockLand/blob/master/Documentation/Uc4.png](https://github.com/DanielHauge/BlockLand/blob/master/Documentation/Uc4.png)
 ----------------------------
 ###### UC5
 Use case name: Mine Hashvalue.
@@ -288,6 +292,7 @@ Post-conditions:
 - A: The Hive collectively adds the new blockchain to thier databases.
 - B. Hive returns illegal and the systems drops the new blockchain
 
+![https://github.com/DanielHauge/BlockLand/blob/master/Documentation/Uc5.png](https://github.com/DanielHauge/BlockLand/blob/master/Documentation/Uc5.png)
 --------------------------------
 ###### UC6
 Use case name: Verify Hashvalue.
@@ -314,6 +319,7 @@ Post-condition:
 - A: The Hive collectively adds the data to thier database.
 - B: The Hive collectively ignores the data.
 
+![https://github.com/DanielHauge/BlockLand/blob/master/Documentation/Uc6.png](https://github.com/DanielHauge/BlockLand/blob/master/Documentation/Uc6.png)
 -------------------------------
 ###### UC7
 Use cast name: Instigate Change.
@@ -330,6 +336,7 @@ Pre-condition: the selected System is running
 Post-condition:
 - A: The system engages UC5 but with the intentional data instead of the random data.
 
+![https://github.com/DanielHauge/BlockLand/blob/master/Documentation/Uc7.png](https://github.com/DanielHauge/BlockLand/blob/master/Documentation/Uc7.png)
 -----------------------------------------
 ###### UC8
 Use case name: Get status.
@@ -344,6 +351,8 @@ Pre-condition: System is running and contains data in it's database
 
 Post-condition:
 - A: The system responds with data
+
+![https://github.com/DanielHauge/BlockLand/blob/master/Documentation/U8.png](https://github.com/DanielHauge/BlockLand/blob/master/Documentation/Uc8.png)
 -----------------------------------------
 
 
