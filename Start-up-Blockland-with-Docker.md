@@ -4,5 +4,7 @@
 - Install docker and docker-compose in one line:
 
 ```wget -O - https://bit.ly/docker-install | bash```
-- Run the command ```docker build -t p2ptest:2 Blockland/.```
-- Run the command ```docker-compose up```
+- Run the command 
+```docker build -t p2ptest:2 Blockland/.```
+- Run the command 
+```docker-compose up```
