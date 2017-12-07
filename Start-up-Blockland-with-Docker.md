@@ -8,7 +8,7 @@
 
 ```cd BlockLand```
 
-```docker build -t p2ptest:2 BlockLand/.```
+```docker build -t p2ptest:2 PeerToPeer/.```
 - Run the command 
 
 ```cd PeerToPeer```
