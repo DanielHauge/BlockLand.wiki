@@ -5,6 +5,7 @@
 
 ```wget -O - https://bit.ly/docker-install | bash```
 - Run the command 
-```docker build -t p2ptest:2 Blockland/.```
+```cd Blockland/```
+```docker build -t p2ptest:2.```
 - Run the command 
 ```docker-compose up```
