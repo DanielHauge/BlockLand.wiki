@@ -5,9 +5,12 @@
 
 ```wget -O - https://bit.ly/docker-install | bash```
 - Run the command 
+
+```cd BlockLand```
+
 ```docker build -t p2ptest:2 BlockLand/.```
 - Run the command 
 
-```cd BlockLand```
+```cd PeerToPeer```
 
 ```docker-compose up```
