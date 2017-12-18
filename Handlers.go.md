@@ -16,7 +16,7 @@ status returns all currently connected nodes and the current state of discussion
 ```golang
 func Status(w http.ResponseWriter, r *http.Request)
 ```
-GetChain asks another node for the current blockchain, usually called when the node calling this command is recently started up.
+GetChain gets the full blockchain and prints it out for the user.
 ```golang
 func GetChain(w http.ResponseWriter, r *http.Request)
 ```
