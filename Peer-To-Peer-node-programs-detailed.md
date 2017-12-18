@@ -46,3 +46,13 @@
 
 - [[MinersGuild.go]]
 >- This file handles everything to do with Proof-Of-Work principle of Blocks. This includes, Mining of blocks and Inspection.
+
+#### Monitoring
+
+- [[Prom.go]]
+>- This file contains everything that has to do with prometheus metrics
+
+#### Business logic (Queue system)
+
+- [[QueueHQ.go]]
+>- This file contains the functions and logic for handling the queue system.
