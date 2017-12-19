@@ -1,0 +1,1 @@
+The simulator program is a standalone system we implemented, to make the system automatically do work without user interaction, it has functionality to check the current state of discussions, and makes join calls on randomly selected nodes to simulate activity.
