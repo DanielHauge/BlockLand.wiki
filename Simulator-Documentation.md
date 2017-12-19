@@ -154,14 +154,6 @@ this function allows the simulator to make it's node leave it's current discussi
 ```golang
 func simulateRemoveFromQueue(url string)
 ```
-???
-```golang
-func simulateAnswerToOffer(answer bool) bool
-```
-This function is currently unused
-```golang
-func simulateMoveOut(url string) string
-```
 this function allows the simulator to ask for the nodes current status
 ```golang
 func simulateCheckStatusInQueue(url string) QueueStatus
